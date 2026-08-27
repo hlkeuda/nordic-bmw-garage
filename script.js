@@ -19,6 +19,6 @@ document.querySelectorAll('#main-nav a').forEach((link) => {
 joinForm.addEventListener('submit', (event) => {
   event.preventDefault();
   const email = new FormData(joinForm).get('email');
-  formMessage.textContent = `Kiitos, ${email}! Olet nyt mukana tallin listoilla.`;
+  formMessage.textContent = `Kiitos, ${email}! Olet nyt mukana meidän tallin listoilla.`;
   joinForm.reset();
 });
