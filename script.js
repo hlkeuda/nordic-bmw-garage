@@ -19,6 +19,15 @@ document.querySelectorAll('#main-nav a').forEach((link) => {
 joinForm.addEventListener('submit', (event) => {
   event.preventDefault();
   const email = new FormData(joinForm).get('email');
-  formMessage.textContent = `Kiitos, ${email}! Olet nyt mukana meidän tallin listoilla.`;
+  const messages = [
+    'Tervetuloa mukaan! 🐴',
+    'Hienoa, että liityit joukkoon! 🐎',
+    'Satuloi itsesi valmiiksi – olet mukana! ✨',
+  ];
+  const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+  formMessage.textContent = `Kiitos, ${email}! ${randomMessage}`;
   joinForm.reset();
 });
+
+
+
